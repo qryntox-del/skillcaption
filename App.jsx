@@ -3,7 +3,8 @@ import { useEffect, useState } from "react"
 export default function App(){
   const[showMSg, SetShowMsg] = useState(false); 
 
-
+ let list = ["Apple","Mango","pinaple","Banana"];
+  let btn = [1,2,3];
 
 
 
@@ -31,6 +32,26 @@ export default function App(){
     )}
     <h1>Count {count}</h1>
     <button onClick={()=>setCount(count=> count+1)} >Increasing</button>
+
+
+ <h1>Helloo</h1>
+    <ul>
+{list.map((sham,index)=>(
+  <li>{sham}</li>
+))}
+    </ul>
+    {btn.map((item,index)=>(
+      <button>{item}</button>
+    ))}
+
+<ol>
+  {list.map((sam,index)=>(
+  <li>{sam}</li>
+  ))}
+</ol>
+{btn.map((sam,index)=>(
+  <button>{sam}</button>
+))}
     </>
   )
 }
