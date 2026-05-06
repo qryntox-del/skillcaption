@@ -5,8 +5,18 @@ export default function App(){
 
  let list = ["Apple","Mango","pinaple","Banana"];
   let btn = [1,2,3];
+<br></br>
+let [username, setUsername] = useState('')
+  let [email, setEmail] = useState('')
 
+  const handleSumbit = (e)=>{
+    e.preventDefault();
+    console.log(username);
+    console.log(email);
 
+    setUsername("");
+    setEmail("");
+  } 
 
   const[count,setCount] = useState(0);
 
@@ -52,6 +62,37 @@ export default function App(){
 {btn.map((sam,index)=>(
   <button>{sam}</button>
 ))}
+<br></br>
+
+<form onSubmit={handleSumbit}>
+      <label>Name:- </label>
+      <input
+        type="text"
+        value={username}
+        onChange={(e) => setUsername(e.target.value)}
+        placeholder="Username"
+        required
+      />
+      <br></br><br></br>
+      <label>Email:- </label>
+      <input
+        type="email"
+        value={email}
+        onChange={(e) => {
+          setEmail(e.target.value)
+        }}
+        placeholder="Email"
+        required
+      />
+      
+      <br></br><br></br>
+      <button type="submit">Submit</button>
+    </form>
+  
+
+
+
+
     </>
   )
 }
