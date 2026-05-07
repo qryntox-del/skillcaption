@@ -63,7 +63,12 @@ let [username, setUsername] = useState('')
   <button>{sam}</button>
 ))}
 <br></br>
-
+<h1 className="sam">sign up form</h1>
+<h2 style={{
+  color:"blue"
+}
+ 
+}>complete the form</h2>
 <form onSubmit={handleSumbit}>
       <label>Name:- </label>
       <input
